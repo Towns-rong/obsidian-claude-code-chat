@@ -1,9 +1,9 @@
 {
-  "id": "claude-code-chat",
-  "name": "Claude Code Chat",
+  "id": "claude-bridge",
+  "name": "Claude Bridge",
   "version": "1.0.0",
   "minAppVersion": "1.0.0",
   "description": "Chat with Claude Code directly inside Obsidian — full file access, shell, and tool capabilities.",
-  "author": "棠",
+  "author": "Towns-rong",
   "isDesktopOnly": true
 }

@@ -1,4 +1,4 @@
-# Obsidian Claude Code Chat
+# Obsidian Claude Bridge
 
 Chat with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) directly inside Obsidian — with full file system access, shell commands, and tool capabilities.
 
@@ -24,14 +24,14 @@ Chat with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) directly
 
 1. Clone this repo into your vault's plugins directory:
    ```
-   git clone https://github.com/Towns-rong/obsidian-claude-code-chat.git .obsidian/plugins/claude-code-chat
+   git clone https://github.com/Towns-rong/obsidian-claude-bridge.git .obsidian/plugins/claude-bridge
    ```
 2. Restart Obsidian
 3. Enable "Claude Code Chat" in Settings → Community Plugins
 
 ### Manual
 
-Download `main.js`, `manifest.json`, and `styles.css` from the latest release and place them in `<vault>/.obsidian/plugins/claude-code-chat/`.
+Download `main.js`, `manifest.json`, and `styles.css` from the latest release and place them in `<vault>/.obsidian/plugins/claude-bridge/`.
 
 ## Usage
 

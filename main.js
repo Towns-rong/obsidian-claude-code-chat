@@ -1,7 +1,7 @@
 const { Plugin, ItemView, MarkdownRenderer } = require('obsidian');
 const { spawn } = require('child_process');
 
-const VIEW_TYPE = 'claude-code-chat-view';
+const VIEW_TYPE = 'claude-bridge-view';
 
 // ========== Chat View ==========
 class ClaudeChatView extends ItemView {
@@ -13,7 +13,7 @@ class ClaudeChatView extends ItemView {
     }
 
     getViewType() { return VIEW_TYPE; }
-    getDisplayText() { return 'Claude Chat'; }
+    getDisplayText() { return 'Claude Bridge'; }
     getIcon() { return 'message-square'; }
 
     async onOpen() {
