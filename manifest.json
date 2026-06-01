@@ -1,9 +1,9 @@
 {
   "id": "claude-bridge",
   "name": "Claude Bridge",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "minAppVersion": "1.0.0",
-  "description": "Chat with Claude Code directly inside Obsidian — full file access, shell, and tool capabilities.",
+  "description": "在 Obsidian 内与 Claude Code 对话。自动读取当前笔记作为上下文，支持流式输出和快捷操作。",
   "author": "Towns-rong",
   "isDesktopOnly": true
 }
